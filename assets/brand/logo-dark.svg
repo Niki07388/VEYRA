@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="72" viewBox="0 0 240 72" role="img" aria-label="loop">
+  <g transform="translate(4 4) scale(0.64)">
+    <circle cx="36" cy="40" r="23" fill="none" stroke="#FF6B5E" stroke-width="11"/>
+    <circle cx="60" cy="62" r="23" fill="none" stroke="#2D9D78" stroke-width="11"/>
+    <circle cx="78" cy="22" r="7.2" fill="#FFC542"/>
+  </g>
+  <text x="76" y="49" font-family="Nunito, 'Segoe UI', sans-serif" font-size="42" font-weight="900" letter-spacing="-1.5" fill="#FAF8F5">loop</text>
+</svg>
